@@ -1,11 +1,15 @@
 * https://www.tensorflow.org/versions/master/get_started/os_setup.html
 
+ * python 2.7
 ```
-# Mac OS X, GPU enabled, Python 3.4 or 3.5:
+export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-0.10.0rc0-py2-none-any.whl
+pip install --ignore-installed --upgrade $TF_BINARY_URL
+```
+
+ * python 3
+```
 $ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/mac/gpu/tensorflow-0.10.0rc0-py3-none-any.whl
 Install TensorFlow:
-
-# Python 3
 $ sudo pip3 install --upgrade $TF_BINARY_URL
 ```
 
