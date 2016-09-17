@@ -9,3 +9,13 @@ Install TensorFlow:
 $ sudo pip3 install --upgrade $TF_BINARY_URL
 ```
 
+
+### wavenet
+
+```
+git clone git@github.com:ibab/tensorflow-wavenet.git
+cd tensorflow-wavenet
+wget http://homepages.inf.ed.ac.uk/jyamagis/release/VCTK-Corpus.tar.gz
+tar xvzf VCTK-Corpus.tar.gz
+python3 train.py
+```
