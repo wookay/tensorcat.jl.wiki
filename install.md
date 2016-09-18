@@ -23,3 +23,7 @@ $ wget http://homepages.inf.ed.ac.uk/jyamagis/release/VCTK-Corpus.tar.gz
 $ tar xvzf VCTK-Corpus.tar.gz
 $ python3 train.py
 ```
+
+
+* tflearn spiral.ipynb
+ - https://github.com/tflearn/tflearn/tree/master/examples/notebooks
